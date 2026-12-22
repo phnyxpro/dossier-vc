@@ -68,7 +68,7 @@ export const ORGANIZATION_LD = {
     {
       "@type": "ContactPoint",
       contactType: "customer support",
-      email: "support@ventureble.com",
+      email: "info@ventureble.com",
       availableLanguage: ["English", "Spanish", "French", "Dutch"],
     },
   ],

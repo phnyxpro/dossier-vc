@@ -10,7 +10,7 @@ export type LegalDoc = {
   sections: LegalSection[];
 };
 
-export const SUPPORT_EMAIL = "support@ventureble.com";
+export const SUPPORT_EMAIL = "info@ventureble.com";
 export const SECURITY_EMAIL = "security@ventureble.com";
 export const PRIVACY_EMAIL = "privacy@ventureble.com";
 export const COMPANY_LINE = "Ventureble Ltd — Port of Spain, Trinidad and Tobago";
